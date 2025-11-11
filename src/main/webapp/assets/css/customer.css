@@ -1,0 +1,98 @@
+/* Basic customer page styles */
+body {
+  background: #f8f9fa;
+}
+.page-title {
+  text-align: center;
+  margin-top: 18px;
+  margin-bottom: 18px;
+  font-weight: 700;
+}
+.info-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+.search-box .input-group {
+  max-width: 720px;
+  margin: 0 auto;
+}
+#dishesTable tbody td .input-group .form-control {
+  width: 60px;
+}
+.table-responsive {
+  margin-top: 18px;
+}
+.btn-sm {
+  padding: 0.25rem 0.5rem;
+}
+.cart-count {
+  font-weight: 700;
+}
+
+@media (max-width: 576px) {
+  .info-card .text-center {
+    font-size: 14px;
+    display: block;
+  }
+  .info-card .text-start,
+  .info-card .text-end {
+    display: block;
+    margin: 6px 0;
+  }
+}
+.info-pill {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding: 0.6rem 1rem;
+  border: 1px solid #e9ecef;
+  background: #fff;
+  border-radius: 999px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+  width: fit-content;
+  max-width: 100%;
+}
+.info-pill .item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  white-space: nowrap;
+}
+.info-pill .label {
+  color: #6c757d;
+}
+.info-pill .sep {
+  width: 1px;
+  height: 20px;
+  background: #e9ecef;
+}
+
+/* Nút đẹp */
+.btn-pretty {
+  border-radius: 999px;
+  padding: 0.6rem 1rem;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.06);
+}
+.btn-pretty i {
+  margin-right: 0.5rem;
+}
+
+/* Thẻ bảng */
+.table-card {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.table-card .table-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #eee;
+}
+.total-right {
+  font-size: 1.125rem;
+}

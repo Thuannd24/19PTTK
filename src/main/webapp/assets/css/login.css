@@ -1,0 +1,70 @@
+/* Custom styles for Login page */
+html,
+body {
+  height: 100%;
+}
+.body-bg {
+  background: linear-gradient(180deg, #fbfdff 0%, #f2f8ff 100%);
+  font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+.login-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2.5rem;
+}
+.card-login {
+  border: 0;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(16, 24, 40, 0.06);
+  overflow: hidden;
+  max-width: 540px;
+  width: 100%;
+  background: #ffffff;
+}
+.card-login .card-body {
+  padding: 2rem 2.25rem;
+}
+.logo-lg {
+  width: 64px;
+  height: 64px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #ffd54a, #ffb300);
+}
+.card-login h3 {
+  margin: 0;
+  font-weight: 600;
+}
+.card-login p.small {
+  color: #6b7280;
+}
+.form-floating > .form-control:focus ~ label,
+.form-floating > .form-control:not(:placeholder-shown) ~ label {
+  opacity: 0.65;
+}
+.btn-warning {
+  background-image: linear-gradient(90deg, #ffd54a, #ffc107);
+  border: none;
+}
+.small-muted {
+  color: #6c757d;
+  font-size: 0.9rem;
+}
+.show-password {
+  cursor: pointer;
+}
+.footer-note {
+  font-size: 0.85rem;
+  color: #6b7280;
+  margin-top: 0.75rem;
+}
+@media (max-width: 576px) {
+  .card-login .card-body {
+    padding: 1.5rem;
+  }
+}
